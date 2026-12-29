@@ -102,3 +102,7 @@ automation:
 **After** (Request Activation integration):
 
 Just configure through the UI — select the three `input_boolean` entities as request sources and `switch.circulation_pump` as the target entity. Done.
+
+## License
+
+[MIT](LICENSE)
